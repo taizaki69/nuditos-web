@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Precios · Nuditos</title>
+  <meta name="description" content="Llaveros a crochet desde S/ 6. Combos para amigos y precios especiales para tu salón o promoción.">
+  <meta name="theme-color" content="#D63A6E">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Precios · Nuditos">
+  <meta property="og:description" content="Tejidos a mano en Jaén. Desde S/ 6. Elige tu diseño y pídelo por WhatsApp.">
+
+  <!-- Icono de la pestaña y del acceso directo en celulares (carpeta img/) -->
+  <link rel="icon" type="image/svg+xml" href="img/logo-nuditos-icono.svg">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos: los colores y las fuentes se cambian al inicio de estilos.css -->
+  <link rel="stylesheet" href="estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<!-- =================== MENÚ (igual en todas las páginas) =================== -->
+<header class="menu">
+  <div class="contenedor">
+    <a href="index.html" class="logo">
+      <img src="img/logo-nuditos.svg" alt="Nuditos, llaveros a crochet – inicio" width="206" height="50">
+    </a>
+    <button type="button" id="boton-menu" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menú
+    </button>
+    <nav id="menu-principal" aria-label="Principal">
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html" aria-current="page">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="catalogo.html" class="boton boton-principal">Ver catálogo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- =================== CABECERA DE PÁGINA =================== -->
+<section class="pagina-hero">
+  <div class="contenedor">
+    <svg class="hero-llavero" data-llavero="1" viewBox="0 0 200 330" aria-hidden="true"></svg>
+    <span class="etiqueta">Precios</span>
+    <h1>Desde S/&nbsp;6. <em>Sin sorpresas.</em></h1>
+    <p>Mientras más llevas, más ahorras.</p>
+  </div>
+</section>
+
+<!-- =================== PRECIOS =================== -->
+<section id="precios">
+  <div class="contenedor">
+    <div class="planes">
+      <div class="plan animar">
+        <h3>Clásico</h3>
+        <span class="precio">S/&nbsp;6</span>
+        <p>Figuras del catálogo en los colores que elijas.</p>
+        <ul>
+          <li>Corazón, estrella, fresa, flor, hongo o gatito</li>
+          <li>Color principal + color de detalle</li>
+          <li>Argolla metálica incluida</li>
+        </ul>
+        <a href="catalogo.html" class="boton boton-secundario">Ver catálogo</a>
+      </div>
+      <div class="plan destacado animar">
+        <div class="cabecera"><h3>Personalizado</h3><span class="sello">Recomendado</span></div>
+        <span class="precio">desde S/&nbsp;8</span>
+        <p>Tu idea hecha llavero: inicial, nombre en cuentitas y extras.</p>
+        <ul>
+          <li>Inicial tejida o nombre de hasta 8 letras</li>
+          <li>Pompón o cascabel (+S/&nbsp;1 c/u)</li>
+          <li>Te enviamos foto antes de entregar</li>
+        </ul>
+        <a href="personaliza.html" class="boton boton-principal">Diseñar el mío</a>
+      </div>
+      <div class="plan animar">
+        <h3>Combo amigos</h3>
+        <span class="precio">3 x S/&nbsp;15</span>
+        <p>Llaveros a juego para tu grupo, pareja o mejor amiga.</p>
+        <ul>
+          <li>Desde 3 llaveros</li>
+          <li>15% de descuento en cualquier diseño</li>
+          <li>Diseños que combinan entre sí</li>
+        </ul>
+        <a href="#" data-whatsapp="¡Hola Nuditos! Quiero un Combo amigos de 3 llaveros (3 x S/ 15). Estos son los diseños que me gustan:" class="boton boton-secundario" target="_blank" rel="noopener">Pedir combo</a>
+      </div>
+    </div>
+    <div class="aviso-grupal">
+      <div>
+        <strong>¿Pedido para todo tu salón o promoción?</strong>
+        <span>Desde 10 llaveros con los colores o el año de tu promo, a S/&nbsp;5 cada uno.</span>
+      </div>
+      <a href="#" data-whatsapp="¡Hola Nuditos! Quiero cotizar un pedido grupal para mi salón/promoción. Somos ___ personas." class="enlace-fuerte" target="_blank" rel="noopener">Cotizar por WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- =================== SIGUIENTE PÁGINA =================== -->
+<a class="siguiente" href="como-funciona.html">
+  <span class="contenedor"><small>Sigue explorando</small><strong>Cómo funciona <span aria-hidden="true">→</span></strong></span>
+</a>
+
+</main>
+
+<!-- =================== PIE DE PÁGINA (igual en todas las páginas) =================== -->
+<footer class="pie">
+  <div class="contenedor">
+    <img src="img/logo-nuditos-blanco.svg" alt="Nuditos" width="165" height="40" class="pie-logo">
+    <nav class="pie-enlaces" aria-label="Pie de página">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <span>© 2026 Nuditos · Llaveros tejidos a mano en Jaén, Cajamarca – Perú</span>
+    <a href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener">WhatsApp: <span data-whatsapp-texto>930 689 370</span></a>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="whatsapp-flotante" href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+  <span class="whatsapp-flotante-texto">¿Dudas? Escríbenos</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

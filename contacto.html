@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto y pedidos especiales · Nuditos</title>
+  <meta name="description" content="Cuéntanos tu idea y te tejemos tu llavero. Escríbenos por WhatsApp.">
+  <meta name="theme-color" content="#D63A6E">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Contacto y pedidos especiales · Nuditos">
+  <meta property="og:description" content="Tejidos a mano en Jaén. Desde S/ 6. Elige tu diseño y pídelo por WhatsApp.">
+
+  <!-- Icono de la pestaña y del acceso directo en celulares (carpeta img/) -->
+  <link rel="icon" type="image/svg+xml" href="img/logo-nuditos-icono.svg">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos: los colores y las fuentes se cambian al inicio de estilos.css -->
+  <link rel="stylesheet" href="estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<!-- =================== MENÚ (igual en todas las páginas) =================== -->
+<header class="menu">
+  <div class="contenedor">
+    <a href="index.html" class="logo">
+      <img src="img/logo-nuditos.svg" alt="Nuditos, llaveros a crochet – inicio" width="206" height="50">
+    </a>
+    <button type="button" id="boton-menu" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menú
+    </button>
+    <nav id="menu-principal" aria-label="Principal">
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+      <a href="catalogo.html" class="boton boton-principal">Ver catálogo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- =================== CABECERA DE PÁGINA =================== -->
+<section class="pagina-hero">
+  <div class="contenedor">
+    <svg class="hero-llavero" data-llavero="5" viewBox="0 0 200 330" aria-hidden="true"></svg>
+    <span class="etiqueta">Contacto</span>
+    <h1>Cuéntanos tu idea y <em>te la tejemos.</em></h1>
+    <p>Completa tus datos y se abre WhatsApp con tu mensaje listo.</p>
+  </div>
+</section>
+
+<!-- =================== PEDIDO =================== -->
+<section id="pedido" class="oscura pedido">
+  <div class="contenedor dos-columnas">
+    <div class="bloque-texto">
+      <h2>Nuestra promesa</h2>
+      <ul class="garantias">
+        <li>Te enviamos foto antes de entregar</li>
+        <li>Pagas 50% al confirmar y el resto al recibir</li>
+        <li>Si llega con algún defecto, lo rehacemos gratis</li>
+        <li>Entrega gratis en Jaén</li>
+      </ul>
+      <a class="contacto" href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        <span>WhatsApp: <span data-whatsapp-texto>930 689 370</span></span>
+      </a>
+    </div>
+
+    <form id="formulario-pedido" class="formulario">
+      <div>
+        <label for="f-nombre">Tu nombre</label>
+        <input id="f-nombre" name="nombre" type="text" placeholder="Ej. Valentina" autocomplete="given-name" required>
+      </div>
+      <div>
+        <label for="f-plan">¿Qué quieres?</label>
+        <select id="f-plan" name="plan">
+          <option>Clásico</option>
+          <option selected>Personalizado</option>
+          <option>Combo amigos</option>
+          <option>Pedido grupal (salón / promoción)</option>
+          <option>Otra idea</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-idea">Cuéntanos tu idea</label>
+        <textarea id="f-idea" name="idea" rows="4" placeholder="Figura, colores, nombre, para quién es…"></textarea>
+      </div>
+      <button type="submit" class="boton boton-whatsapp boton-grande">Enviar por WhatsApp</button>
+      <span class="nota">Se abrirá WhatsApp con tu mensaje; solo tienes que presionar enviar.</span>
+    </form>
+  </div>
+</section>
+
+
+<!-- =================== SIGUIENTE PÁGINA =================== -->
+<a class="siguiente" href="index.html">
+  <span class="contenedor"><small>Volver al</small><strong>Inicio <span aria-hidden="true">→</span></strong></span>
+</a>
+
+</main>
+
+<!-- =================== PIE DE PÁGINA (igual en todas las páginas) =================== -->
+<footer class="pie">
+  <div class="contenedor">
+    <img src="img/logo-nuditos-blanco.svg" alt="Nuditos" width="165" height="40" class="pie-logo">
+    <nav class="pie-enlaces" aria-label="Pie de página">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <span>© 2026 Nuditos · Llaveros tejidos a mano en Jaén, Cajamarca – Perú</span>
+    <a href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener">WhatsApp: <span data-whatsapp-texto>930 689 370</span></a>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="whatsapp-flotante" href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+  <span class="whatsapp-flotante-texto">¿Dudas? Escríbenos</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

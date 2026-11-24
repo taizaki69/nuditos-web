@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diseña tu llavero · Nuditos</title>
+  <meta name="description" content="Arma tu llavero a crochet: figura, colores, nombre y extras. Mira el precio al instante y pídelo por WhatsApp.">
+  <meta name="theme-color" content="#D63A6E">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Diseña tu llavero · Nuditos">
+  <meta property="og:description" content="Tejidos a mano en Jaén. Desde S/ 6. Elige tu diseño y pídelo por WhatsApp.">
+
+  <!-- Icono de la pestaña y del acceso directo en celulares (carpeta img/) -->
+  <link rel="icon" type="image/svg+xml" href="img/logo-nuditos-icono.svg">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos: los colores y las fuentes se cambian al inicio de estilos.css -->
+  <link rel="stylesheet" href="estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<!-- =================== MENÚ (igual en todas las páginas) =================== -->
+<header class="menu">
+  <div class="contenedor">
+    <a href="index.html" class="logo">
+      <img src="img/logo-nuditos.svg" alt="Nuditos, llaveros a crochet – inicio" width="206" height="50">
+    </a>
+    <button type="button" id="boton-menu" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menú
+    </button>
+    <nav id="menu-principal" aria-label="Principal">
+      <a href="personaliza.html" aria-current="page">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="catalogo.html" class="boton boton-principal">Ver catálogo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- =================== CABECERA DE PÁGINA =================== -->
+<section class="pagina-hero">
+  <div class="contenedor">
+    <svg class="hero-llavero" data-llavero="6" viewBox="0 0 200 330" aria-hidden="true"></svg>
+    <span class="etiqueta">Personaliza</span>
+    <h1>Diséñalo <em>tú.</em></h1>
+    <p>Elige figura, colores y extras. Ves el precio al instante.</p>
+  </div>
+</section>
+
+<!-- =================== PERSONALIZADOR =================== -->
+<!-- Las figuras, colores y precios se editan en script.js (sección CONFIGURACIÓN) -->
+<section id="disenos" class="personalizador">
+  <div class="contenedor">
+
+    <div class="personalizador-grid">
+      <div class="columna-vista">
+        <!-- Vista previa del llavero -->
+        <div class="panel lienzo-panel">
+          <div class="lienzo">
+            <svg id="llavero-svg" role="img" aria-label="Vista previa de tu llavero" viewBox="0 0 200 330"></svg>
+          </div>
+        </div>
+
+        <!-- Resumen, precio y botón de pedido -->
+        <div class="panel pedido-diseno">
+          <div id="resumen" class="resumen" aria-live="polite"></div>
+          <div class="precio-fila">
+            <div>
+              <div class="precio-total" id="precio-total">S/&nbsp;6</div>
+              <div class="precio-nota" id="precio-nota"></div>
+            </div>
+            <div class="cantidad" role="group" aria-label="Cantidad">
+              <button type="button" id="menos" aria-label="Quitar uno">−</button>
+              <output id="cantidad" aria-live="polite">1</output>
+              <button type="button" id="mas" aria-label="Agregar uno">+</button>
+            </div>
+          </div>
+          <div class="acciones-diseno">
+            <a id="pedir-diseno" class="boton boton-whatsapp" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+            <button type="button" id="sorprendeme" class="boton boton-secundario">Sorpréndeme</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Opciones -->
+      <div class="panel opciones">
+        <fieldset class="opcion">
+          <legend>1. Figura</legend>
+          <div class="chips" id="opciones-figura"></div>
+        </fieldset>
+
+        <div class="opcion" id="bloque-inicial" hidden>
+          <label for="campo-inicial">Tu inicial <span class="ayuda">(1 o 2 letras)</span></label>
+          <input id="campo-inicial" class="campo campo-corto" type="text" maxlength="2" value="A" autocomplete="off">
+        </div>
+
+        <fieldset class="opcion">
+          <legend>2. Color principal: <span class="ayuda" id="nombre-color"></span></legend>
+          <div class="chips" id="opciones-color"></div>
+        </fieldset>
+
+        <fieldset class="opcion">
+          <legend>3. Color de detalle: <span class="ayuda" id="nombre-detalle"></span></legend>
+          <div class="chips" id="opciones-detalle"></div>
+        </fieldset>
+
+        <div class="opcion">
+          <label for="campo-nombre">4. Nombre en cuentitas <span class="ayuda" id="ayuda-nombre"></span></label>
+          <input id="campo-nombre" class="campo" type="text" maxlength="8" placeholder="Hasta 8 letras" autocomplete="off">
+        </div>
+
+        <fieldset class="opcion">
+          <legend>5. Extras</legend>
+          <div class="chips" id="opciones-extras"></div>
+        </fieldset>
+
+        <fieldset class="opcion">
+          <legend>6. Argolla</legend>
+          <div class="chips" id="opciones-argolla"></div>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =================== SIGUIENTE PÁGINA =================== -->
+<a class="siguiente" href="precios.html">
+  <span class="contenedor"><small>Sigue explorando</small><strong>Precios <span aria-hidden="true">→</span></strong></span>
+</a>
+
+</main>
+
+<!-- =================== PIE DE PÁGINA (igual en todas las páginas) =================== -->
+<footer class="pie">
+  <div class="contenedor">
+    <img src="img/logo-nuditos-blanco.svg" alt="Nuditos" width="165" height="40" class="pie-logo">
+    <nav class="pie-enlaces" aria-label="Pie de página">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <span>© 2026 Nuditos · Llaveros tejidos a mano en Jaén, Cajamarca – Perú</span>
+    <a href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener">WhatsApp: <span data-whatsapp-texto>930 689 370</span></a>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="whatsapp-flotante" href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+  <span class="whatsapp-flotante-texto">¿Dudas? Escríbenos</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

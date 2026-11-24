@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuditos · Llaveros a crochet personalizados en Jaén</title>
+  <meta name="description" content="Llaveros a crochet personalizados, tejidos a mano en Jaén, Cajamarca. Desde S/ 6. Elige tu diseño y pídelo por WhatsApp.">
+  <meta name="theme-color" content="#D63A6E">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Nuditos · Llaveros a crochet personalizados en Jaén">
+  <meta property="og:description" content="Tejidos a mano en Jaén. Desde S/ 6. Elige tu diseño y pídelo por WhatsApp.">
+
+  <!-- Icono de la pestaña y del acceso directo en celulares (carpeta img/) -->
+  <link rel="icon" type="image/svg+xml" href="img/logo-nuditos-icono.svg">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos: los colores y las fuentes se cambian al inicio de estilos.css -->
+  <link rel="stylesheet" href="estilos.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!--
+  CÓMO EDITAR ESTA PÁGINA
+  · Textos: cámbialos aquí mismo, en este archivo.
+  · Colores y fuentes: al inicio de estilos.css.
+  · Número de WhatsApp, precios, catálogo, figuras y colores de hilo:
+    sección CONFIGURACIÓN al inicio de script.js.
+  · Menú y pie de página: se repiten en cada página (.html); si cambias uno, cambia todos.
+  · Logo: archivos en la carpeta img/ (para cambiarlo, reemplaza esos archivos).
+  · Los enlaces con data-whatsapp="mensaje" abren WhatsApp con ese mensaje ya escrito.
+-->
+
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<!-- =================== MENÚ (igual en todas las páginas) =================== -->
+<header class="menu">
+  <div class="contenedor">
+    <a href="index.html" class="logo">
+      <img src="img/logo-nuditos.svg" alt="Nuditos, llaveros a crochet – inicio" width="206" height="50">
+    </a>
+    <button type="button" id="boton-menu" class="boton-menu" aria-expanded="false" aria-controls="menu-principal">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menú
+    </button>
+    <nav id="menu-principal" aria-label="Principal">
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="catalogo.html" class="boton boton-principal">Ver catálogo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- =================== PORTADA =================== -->
+<section id="inicio" class="hero">
+  <div class="contenedor">
+    <div class="hero-texto">
+      <span class="etiqueta insignia">Hecho a mano en Jaén, Cajamarca</span>
+
+      <!-- Título: describe el producto -->
+      <h1>Llaveros a crochet personalizados, tejidos a mano para&nbsp;ti.</h1>
+
+      <!-- Subtítulo: beneficio principal -->
+      <p class="subtitulo">Algo que nadie más tiene, o el regalo perfecto sin gastar de más. <strong>Desde&nbsp;S/&nbsp;6.</strong></p>
+
+
+      <!-- Botón de acción -->
+      <div class="hero-acciones">
+        <a href="catalogo.html" class="boton boton-principal boton-grande">Ver catálogo</a>
+        <a href="personaliza.html" class="enlace-fuerte">o diséñalo tú →</a>
+      </div>
+    </div>
+
+    <!-- El dibujo se arma con los llaveros de CONFIG.portada (script.js) -->
+    <div class="hero-imagen">
+      <svg id="portada-svg" role="img" aria-label="Llaveros tejidos a crochet colgando de una argolla" viewBox="0 0 420 400"></svg>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TIENDA VS NUDITOS =================== -->
+<!-- Los llaveros de los dos lados los dibuja script.js -->
+<section class="comparacion">
+  <div class="contenedor">
+    <div class="comparacion-grid">
+      <div class="lado lado-tienda animar">
+        <span class="lado-etiqueta">En la tienda</span>
+        <div class="fila-llaveros" id="llaveros-iguales" aria-hidden="true"></div>
+        <p class="lado-frase">Todos <strong>iguales</strong>.<br>Y lo bonito, <strong>caro</strong>.</p>
+      </div>
+      <div class="versus" aria-hidden="true">vs</div>
+      <div class="lado lado-nuditos animar">
+        <span class="lado-etiqueta">En Nuditos</span>
+        <div class="fila-llaveros" id="llaveros-unicos" aria-hidden="true"></div>
+        <p class="lado-frase">Cada uno <strong>único</strong>.<br>Desde <strong>S/&nbsp;6</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== LA SOLUCIÓN, EN CIFRAS =================== -->
+<section class="cifras">
+  <div class="contenedor">
+    <div class="encabezado-seccion animar">
+      <span class="etiqueta">La solución</span>
+      <h2>Llaveros tejidos a mano, pensados para ti y para tu bolsillo.</h2>
+    </div>
+    <ul class="cifras-lista">
+      <li class="animar"><strong>S/&nbsp;6</strong><span>desde, con 15% menos llevando 3 o más</span></li>
+      <li class="animar"><strong>100%</strong><span>a tu medida: figura, colores y hasta tu nombre</span></li>
+      <li class="animar"><strong>3–5 días</strong><span>y entrega gratis en tu colegio en Jaén</span></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- =================== SIGUIENTE PÁGINA =================== -->
+<a class="siguiente" href="catalogo.html">
+  <span class="contenedor"><small>Sigue explorando</small><strong>Catálogo <span aria-hidden="true">→</span></strong></span>
+</a>
+
+</main>
+
+<!-- =================== PIE DE PÁGINA (igual en todas las páginas) =================== -->
+<footer class="pie">
+  <div class="contenedor">
+    <img src="img/logo-nuditos-blanco.svg" alt="Nuditos" width="165" height="40" class="pie-logo">
+    <nav class="pie-enlaces" aria-label="Pie de página">
+      <a href="catalogo.html">Catálogo</a>
+      <a href="personaliza.html">Personaliza</a>
+      <a href="precios.html">Precios</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="preguntas.html">Preguntas</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <span>© 2026 Nuditos · Llaveros tejidos a mano en Jaén, Cajamarca – Perú</span>
+    <a href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener">WhatsApp: <span data-whatsapp-texto>930 689 370</span></a>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="whatsapp-flotante" href="#" data-whatsapp="¡Hola Nuditos! Quiero información sobre sus llaveros." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+  <span class="whatsapp-flotante-texto">¿Dudas? Escríbenos</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
